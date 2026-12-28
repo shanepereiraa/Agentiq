@@ -850,7 +850,7 @@
       <!-- BOTTOM DIVIDER & COPYRIGHT -->
       <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
         <p class="text-xs text-gray-500">
-          © <span id="year">2026</span> AgentIQ. All rights reserved.
+          © <span id="year">2027</span> AgentIQ. All rights reserved.
         </p>
         <div class="flex items-center gap-6 text-xs text-gray-500">
           <a class="hover:text-gray-400 transition-colors" href="/privacy">Privacy Policy</a>
@@ -865,7 +865,7 @@
     (function() {
       'use strict';
       var yearEl = document.getElementById('year-d2c');
-      if (yearEl) yearEl.textContent = new Date().getFullYear();
+      if (yearEl) yearEl.textContent = Math.max(2027, new Date().getFullYear());
       var form = document.getElementById('d2c-leadform');
       if (form) {
         form.addEventListener('submit', function(e) {

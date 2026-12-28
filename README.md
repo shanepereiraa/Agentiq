@@ -141,4 +141,4 @@ Managed via the Vapi dashboard and embedded natively on `index.html`:
 - **Website:** [agentiq.co.in](https://agentiq.co.in)
 - **WhatsApp:** [+91 91596 65277](https://wa.me/919159665277)
 - **Email:** [shane@agentiq.co.in](mailto:shane@agentiq.co.in)
-- **Copyright:** © 2026 AgentIQ. All rights reserved.
+- **Copyright:** © 2027 AgentIQ. All rights reserved.

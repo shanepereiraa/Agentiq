@@ -8,7 +8,7 @@
       // and the chat widget send path.
       var AGENTIQ_API = (window.AgentIQConfig && window.AgentIQConfig.apiBase) || 'https://agentiq-chatbot.onrender.com';
       window.AGENTIQ_API = AGENTIQ_API;
-      var yrEl = document.getElementById('year'); if (yrEl) yrEl.textContent = new Date().getFullYear();
+      var yrEl = document.getElementById('year'); if (yrEl) yrEl.textContent = Math.max(2027, new Date().getFullYear());
       // Magnetic hero CTA — pulls the button 4-6px toward the cursor within ~40px of its edge,
       // resets on mouseleave. Scoped to a single element (.magnetic-cta) per page by design —
       // do not widen this to every CTA on the page.
