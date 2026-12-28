@@ -762,23 +762,15 @@
     <section class="relative pt-24 sm:pt-28 lg:pt-24 pb-10 sm:pb-12 lg:pb-12 px-5 overflow-hidden" style="background:linear-gradient(180deg,#060c1e 0%,#08183a 55%,#060f28 100%)">
       <!-- NEW YEAR BANNER: shows through 6 Jan 2027 (IST), then removes itself. Safe to delete afterwards. -->
       <style>
-        .ny-banner{position:relative;max-width:72rem;margin:0 auto 1.5rem;padding:1.1rem 1.25rem;overflow:hidden;text-align:center;border-radius:1rem;border:1px solid rgba(255,214,140,.35);background:radial-gradient(120% 140% at 0% 0%,rgba(255,138,91,.28),transparent 55%),radial-gradient(120% 140% at 100% 100%,rgba(199,74,255,.30),transparent 55%),linear-gradient(135deg,#0d1640,#1a0f3d);box-shadow:0 10px 40px -12px rgba(255,92,138,.45)}
+        .ny-banner{position:relative;display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;column-gap:.75rem;width:fit-content;max-width:100%;margin:0 auto 1rem;padding:.45rem 1.1rem;overflow:hidden;text-align:center;border-radius:999px;border:1px solid rgba(255,214,140,.35);background:radial-gradient(120% 140% at 0% 0%,rgba(255,138,91,.28),transparent 55%),radial-gradient(120% 140% at 100% 100%,rgba(199,74,255,.30),transparent 55%),linear-gradient(135deg,#0d1640,#1a0f3d);box-shadow:0 6px 20px -10px rgba(255,92,138,.45)}
         .ny-banner[hidden]{display:none}
-        .ny-banner__title{margin:0;font-size:clamp(1.35rem,4.5vw,2.1rem);font-weight:700;line-height:1.2;color:#ffd68c;background:linear-gradient(90deg,#ffd68c,#ff8a5b,#ff5c8a,#d58bff,#ffd68c);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:ny-shine 6s linear infinite}
-        .ny-banner__text{margin:.35rem 0 0;font-size:.9rem;color:#dbe2f4}
-        .ny-banner__burst{position:absolute;top:50%;width:92px;height:92px;margin-top:-46px;pointer-events:none;animation:ny-burst 2.8s ease-out infinite}
-        .ny-banner__burst--l{left:5%}
-        .ny-banner__burst--r{right:5%;animation-delay:1.4s}
+        .ny-banner__title{margin:0;font-size:1rem;font-weight:700;line-height:1.2;color:#ffd68c;background:linear-gradient(90deg,#ffd68c,#ff8a5b,#ff5c8a,#d58bff,#ffd68c);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:ny-shine 6s linear infinite}
+        .ny-banner__text{margin:0;font-size:.8rem;color:#dbe2f4}
         @keyframes ny-shine{to{background-position:-200% center}}
-        @keyframes ny-burst{0%{transform:scale(.3);opacity:0}30%{opacity:1}100%{transform:scale(1.1);opacity:0}}
-        @media (max-width:640px){.ny-banner__burst{display:none}}
-        @media (prefers-reduced-motion:reduce){.ny-banner__title,.ny-banner__burst{animation:none}}
       </style>
       <aside class="ny-banner" id="ny-banner" aria-label="New Year greeting" hidden>
-        <svg class="ny-banner__burst ny-banner__burst--l" viewBox="-50 -50 100 100" fill="none" stroke="#ffd68c" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M0-18V-40M0 18V40M-18 0H-40M18 0H40M-13-13-28-28M13 13 28 28M-13 13-28 28M13-13 28-28"/></svg>
-        <svg class="ny-banner__burst ny-banner__burst--r" viewBox="-50 -50 100 100" fill="none" stroke="#ff5c8a" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M0-18V-40M0 18V40M-18 0H-40M18 0H40M-13-13-28-28M13 13 28 28M-13 13-28 28M13-13 28-28"/></svg>
         <p class="ny-banner__title font-display">✨ Happy New Year 2027 ✨</p>
-        <p class="ny-banner__text">Wishing you a year of happy customers and zero missed messages. From all of us at AgentIQ.</p>
+        <p class="ny-banner__text">Wishing you a brilliant year, from team AgentIQ.</p>
       </aside>
       <script>
         (function () {
